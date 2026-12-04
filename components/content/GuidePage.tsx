@@ -1,5 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
+import AdSlot from "@/components/ads/AdSlot";
 
 export interface GuideContent {
   title: string;
@@ -29,6 +30,7 @@ export default function GuidePage({ content }: { content: GuideContent }) {
         <p>{content.intro}</p>
         <p><strong className="text-text">Who it&apos;s for:</strong> {content.who}</p>
       </div>
+      <AdSlot className="glass-card p-4" />
       <div className="glass-card p-5 space-y-2">
         <h2 className="font-semibold text-green-950">Common fields to include</h2>
         <ul className="list-disc pl-5 text-sm text-muted space-y-1">

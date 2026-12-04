@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { pageMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import AdSlot from "@/components/ads/AdSlot";
 
 export const metadata = pageMetadata({
   title: "EasyBillKit — Free Invoice, Estimate & Receipt Maker",
@@ -64,6 +65,11 @@ export default function HomePage() {
           </p>
         </div>
       </section>
+
+      {/* Responsive ad banner */}
+      <div className="max-w-6xl mx-auto px-4 pb-10">
+        <AdSlot className="glass-card p-4" />
+      </div>
 
       {/* Features */}
       <section className="max-w-6xl mx-auto px-4 pb-20">

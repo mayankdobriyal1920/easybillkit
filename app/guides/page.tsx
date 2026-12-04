@@ -1,5 +1,6 @@
 import { guides } from "@/data/guides";
 import Link from "next/link";
+import AdSlot from "@/components/ads/AdSlot";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({ title: "Invoice Guides", description: "Practical invoice templates and guidance for freelancers and service businesses.", path: "/guides" });
@@ -14,6 +15,7 @@ export default function GuidesIndex() {
           Each guide links to the invoice generator so you can start from a sensible structure.
         </p>
       </div>
+      <AdSlot className="glass-card p-4" />
       <div className="grid gap-4 sm:grid-cols-2">
         {Object.entries(guides).map(([slug, g]) => (
           <Link
